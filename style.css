@@ -1,0 +1,54 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f2f2f2;
+  }
+  
+  header {
+    background: #4a90e2;
+    color: white;
+    text-align: center;
+    padding: 20px;
+  }
+  
+  main {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+  }
+  
+  .post {
+    display: flex;
+    gap: 20px;
+    background: white;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    align-items: center;
+  }
+  
+  .post img {
+    width: 200px;
+    border-radius: 10px;
+  }
+  
+  .conteudo {
+    flex: 1;
+  }
+  
+  .autor {
+    font-size: 12px;
+    color: gray;
+  }
+  
+  .botoes {
+    margin-top: 10px;
+  }
+  
+  button {
+    margin-right: 10px;
+    padding: 5px 10px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+  }
